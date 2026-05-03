@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Geri Sayım Sayacı</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Geri Sayım Sayacı</h1>
+
+<div class="kutu">
+    <input type="date" id="tarih">
+    
+    <!-- 🔥 saniye dahil -->
+    <input type="time" id="saat" step="1">
+
+    <button id="baslat">Başlat</button>
+    <button id="duraklat">Duraklat</button>
+    <button id="sifirla">Sıfırla</button>
+</div>
+
+<h2 id="sayac">Süre: --</h2>
+
+<div class="kum-wrapper">
+    <div class="kum-saat">
+        <div class="ust"></div>
+        <div class="alt"></div>
+        <div class="akan" id="akan"></div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
